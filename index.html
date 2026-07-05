@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мій трекер</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topnav">
+    <div class="brand">Мій трекер</div>
+    <nav>
+      <a href="#/" data-route="/">Дашборд</a>
+      <a href="#/habits" data-route="/habits">Звички</a>
+      <a href="#/tasks" data-route="/tasks">Завдання</a>
+      <a href="#/mood" data-route="/mood">Настрій</a>
+      <a href="#/finance" data-route="/finance">Фінанси</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Перемкнути тему">🌙</button>
+  </header>
+
+  <main id="view-root" class="view-root"></main>
+
+  <script src="src/lib.js"></script>
+  <script src="src/theme.js"></script>
+  <script src="src/habits.js"></script>
+  <script src="src/tasks.js"></script>
+  <script src="src/mood.js"></script>
+  <script src="src/finance.js"></script>
+  <script src="src/dashboard.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
